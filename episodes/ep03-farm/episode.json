@@ -1,0 +1,96 @@
+{
+ "number": 3,
+ "slug": "ep03-farm",
+ "title": "Animal Sounds Song for Toddlers | Pip and Bo | Kids Songs and Nursery Rhymes",
+ "short_name": "Animal Sounds at the Farm",
+ "topic": "Animals and their sounds",
+ "suno_style": "upbeat kids pop sing-along, 115 bpm, bright major key, piano, xylophone, bouncy bass, light drums, hand claps, energetic cute young child lead vocal with very clear pronunciation, kids choir on the hooks, short intro",
+ "verses": [
+  {
+   "scene": "intro",
+   "lines": [
+    "Let's go to the farm with Pip and Bo!"
+   ]
+  },
+  {
+   "scene": "cow",
+   "lines": [
+    "Who's that in the big green field?",
+    "It's a cow, a happy cow!",
+    "What does the cow say? Moo, moo, moo!",
+    "Moo, moo, moo, the cow says moo!",
+    "On the farm, on the farm, Pip and Bo are on the farm!"
+   ]
+  },
+  {
+   "scene": "duck",
+   "lines": [
+    "Who's that splashing in the pond?",
+    "It's a duck, a little duck!",
+    "What does the duck say? Quack, quack, quack!",
+    "Quack, quack, quack, the duck says quack!",
+    "On the farm, on the farm, Pip and Bo are on the farm!"
+   ]
+  },
+  {
+   "scene": "sheep",
+   "lines": [
+    "Who's that fluffy on the hill?",
+    "It's a sheep, a woolly sheep!",
+    "What does the sheep say? Baa, baa, baa!",
+    "Baa, baa, baa, the sheep says baa!",
+    "On the farm, on the farm, Pip and Bo are on the farm!"
+   ]
+  },
+  {
+   "scene": "pig",
+   "lines": [
+    "Who's that rolling in the mud?",
+    "It's a pig, a pink pig!",
+    "What does the pig say? Oink, oink, oink!",
+    "Oink, oink, oink, the pig says oink!",
+    "On the farm, on the farm, Pip and Bo are on the farm!"
+   ]
+  },
+  {
+   "scene": "woof",
+   "lines": [
+    "And what does Bo say? WOOF WOOF!"
+   ]
+  },
+  {
+   "scene": "outro",
+   "lines": [
+    "Moo! Quack! Baa! Oink! Woof!",
+    "Pip-pip hooray!"
+   ]
+  }
+ ],
+ "description_intro": "An animal sounds song for toddlers! Sing along with Pip and his puppy Bo as they visit the farm and meet a cow, a duck, a sheep and a pig, and learn what each animal says. A fun sing-along for toddlers and preschoolers (ages 1 to 5).",
+ "learning_points": [
+  "Farm animals - cow, duck, sheep, pig",
+  "Animal sounds - moo, quack, baa, oink",
+  "Listening and copying sounds"
+ ],
+ "tags": [
+  "animal sounds song for toddlers",
+  "farm animals song",
+  "what does the cow say",
+  "pip and bo",
+  "pip pip hooray",
+  "kids songs",
+  "nursery rhymes",
+  "toddler songs"
+ ],
+ "hashtags": [
+  "#AnimalSounds",
+  "#FarmAnimals",
+  "#KidsSongs",
+  "#NurseryRhymes",
+  "#PipAndBo"
+ ],
+ "playlists": [
+  "Animal Songs",
+  "Pip's Learning Songs"
+ ]
+}

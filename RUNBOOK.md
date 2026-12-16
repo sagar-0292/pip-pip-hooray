@@ -6,7 +6,7 @@ Follow these steps in order. Times are IST. Channel: Pip Pip Hooray (kids, Made 
 ## Hard rules
 - One episode per run. Never publish twice on the same day (check `published.json`).
 - Everything is **Made for Kids**: nothing scary, violent or rude, no brand or known characters, no real people; only Pip, Bo and original friends.
-- Traditional rhymes: use the public-domain words as written; never copy a modern recording, arrangement or a known songwriter's song.
+- Lyrics are always original. Never copy a traditional rhyme's lines (Suno refuses them) or any modern song.
 - If any step can't be finished properly (Chrome not reachable, Suno fails, quality check fails twice), **stop without uploading anything**,
   record the reason in `run_log.md`, push it, and send the owner a short message saying what blocked the run. A skipped day is fine; a broken video is not.
 - Never type passwords, never buy credits or change any plan, never change account settings.
@@ -31,7 +31,7 @@ Create `episodes/<slug>/` with:
   `learning_points`, `tags` (main phrase, the supporting phrases, pip and bo, pip pip hooray, kids songs, nursery rhymes, toddler songs), `hashtags`, `playlists`.
 - Lyrics: use the queue's `lyrics` if present. Otherwise write them: 4 to 6 short verses, about 90 to 110 seconds sung,
   very simple repeated words, one clear thing learned per verse, a Bo moment as the break, Pip's hook at the start and "Pip-pip hooray!" at the end.
-  Traditional rhymes: the traditional words, plus a Pip intro line and outro line.
+  Suno blocks famous rhymes as copyrighted even when they are public domain, so always write original words: for a classic-rhyme topic, write a new Pip song about the same idea (stars, sheep, a clock), never the traditional lines.
 - **scenes.py**: `from pipkit import *`, a `SCENES` dict of `name -> fn(c, t, lt, dur, f)` (t = song time, lt = time into the verse,
   dur = verse length, f = frame), a module variable `MOUTH = None` with helper `mo(f)` for lip sync (copy from ep02), and `thumbnail(surf, c)`.
   Reuse `engine/pipkit.py` (Pip, Bo, sky, sun, clouds, meadow, beach, garden, house, trees, flowers, butterflies, balloons, birds, confetti,
@@ -44,14 +44,20 @@ Create `episodes/<slug>/` with:
   Fix anything wrong: characters cut off, text covering faces, overlapping objects, empty-looking frames, ugly shapes. Repeat until it looks good.
 
 ## 3. Make the song on Suno (in the owner's Chrome)
-1. Open a new tab at `https://suno.com/create`. If it shows a sign-in page, stop (the owner must sign in himself).
-2. Switch to **Custom** mode. Paste the lyrics in Suno format (`[Intro]`, `[Verse 1]`... sections, exactly the episode.json lines).
-   Put `suno_style` in the style box and `short_name` as the title. Typing can drop characters: set the fields with JavaScript using the
-   native value setter and dispatch an `input` event, then read the fields back and compare.
-3. Click **Create** (uses about 10 Suno credits; the owner approved this for scheduled runs). Wait up to 4 minutes for both versions.
-4. Open the first version's song page; its address ends in `/song/<id>`. Download in the workspace:
-   `curl -sSL -o work/song.mp3 https://cdn1.suno.ai/<id>.mp3`. Check it is 60 to 180 seconds long (`ffprobe`).
-   If it is shorter than 60 s, or the analysis below matches fewer than 60% of lines, try the second version.
+1. Open a new tab at `https://suno.com/create` (Advanced mode, model v6-mini). If it shows a sign-in page, stop (the owner must sign in himself).
+   If screenshots time out, the tab is in the background and frozen: wait 10 s and retry twice, then stop.
+2. Lyrics box is a rich-text editor: click "Clear lyrics", wait 1 s, then paste with JavaScript
+   (`DataTransfer` with text/plain + a `paste` ClipboardEvent on the `[contenteditable=true]` editor). Read back the `<p>` texts joined
+   with newlines and compare with the lyrics; if they differ, clear and paste again. Style box (`textarea[placeholder^="heavy kicks"]`) and
+   title (`input[placeholder="Song Title (Optional)"]`): set with the native value setter + `input` event. Set the title **last** (the lyrics paste can clear it).
+3. Click **Create** once (coordinates of the orange Create button; a click by element reference may not register). Uses about 10 of the
+   owner's Suno credits; he approved this for scheduled runs. Each Create gives two full v6-mini versions plus two 1-minute previews.
+   If an error toast says the lyrics contain **copyrighted material**, rewrite the lyrics as original words (no famous rhyme patterns like
+   "E-I-E-I-O" or "here a ..., there a ..."), update episode.json and the scenes to match, and try once more.
+4. Wait about 90 s, until both v6-mini versions show a duration. Get their song ids from the `/song/<id>` links (ignore V6.1 PREVIEW ones).
+   Download in the workspace: `curl -sSL -o work/song.m4a https://d2lwuy8qc234o3.cloudfront.net/1/clip/<id>.m4a`
+   then `ffmpeg -y -i work/song.m4a -b:a 192k work/song.mp3`. Check it is 60 to 180 s long (`ffprobe`).
+   Use the first version; if the analysis below matches fewer than 60% of lines, try the second.
 
 ## 4. Build and check the video
 ```bash
