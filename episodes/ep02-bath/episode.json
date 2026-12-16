@@ -1,0 +1,24 @@
+{
+  "number": 2,
+  "slug": "ep02-bath",
+  "title": "Bath Time Song for Toddlers | Pip and Bo | Kids Songs and Nursery Rhymes",
+  "short_name": "Pip Bath Time Song",
+  "topic": "Body parts and bath routine",
+  "suno_style": "upbeat kids nursery rhyme, cheerful children's choir and young girl lead vocal, ukulele, xylophone, hand claps, bouncy, 118 bpm, bright and happy, preschool",
+  "intro_scene": "intro",
+  "verses": [
+    {"scene": "intro", "lines": ["Splish splash! It's bath time with Pip and Bo!"]},
+    {"scene": "hair", "lines": ["This is the way we wash our hair,", "wash our hair, wash our hair!", "This is the way we wash our hair,", "bubbles everywhere!"]},
+    {"scene": "face", "lines": ["This is the way we wash our face,", "wash our face, wash our face!", "This is the way we wash our face,", "splash, splash, happy face!"]},
+    {"scene": "tummy", "lines": ["This is the way we wash our tummy,", "rub-a-dub, rub-a-dub!", "This is the way we wash our tummy,", "bubbles in the tub!"]},
+    {"scene": "toes", "lines": ["This is the way we wash our toes,", "wiggle, wiggle, ten little toes!", "This is the way we wash our toes,", "bubbles on my nose!"]},
+    {"scene": "splash", "lines": ["Uh oh! Bo jumped in the tub! SPLASH!"]},
+    {"scene": "dry", "lines": ["This is the way we dry off now,", "dry off now, dry off now!", "This is the way we dry off now,", "cozy towel hug, wow!"]},
+    {"scene": "outro", "lines": ["Squeaky clean! Pip-pip hooray!"]}
+  ],
+  "description_intro": "A bath time song for toddlers! Sing along with Pip and his puppy Bo as they wash their hair, face, tummy and toes. A fun, gentle way to make bath time a happy routine for babies, toddlers and preschoolers.",
+  "learning_points": ["Body parts - hair, face, tummy, toes", "A simple bath time routine", "Counting ten little toes"],
+  "tags": ["bath time song", "bath song for kids", "toddler songs", "nursery rhymes", "kids songs", "body parts song", "this is the way", "pip and bo"],
+  "hashtags": ["#BathTimeSong", "#KidsSongs", "#NurseryRhymes", "#ToddlerSongs", "#PipAndBo"],
+  "playlists": ["Bath and Bedtime Songs", "Pip's Learning Songs"]
+}

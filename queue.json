@@ -1,0 +1,277 @@
+{
+ "suno_style_default": "upbeat kids pop sing-along, 115 bpm, bright major key, piano, xylophone, bouncy bass, light drums, hand claps, energetic cute young child lead vocal with very clear pronunciation, kids choir on the hooks, short intro",
+ "queue": [
+  {
+   "number": 3,
+   "slug": "ep03-farm",
+   "name": "Animal Sounds at the Farm",
+   "learn": "Animals and their sounds",
+   "tune": "Old MacDonald (traditional)",
+   "moment": "Bo answers \"woof!\" to every animal",
+   "main_phrase": "Animal Sounds Song for Toddlers",
+   "supporting": [
+    "farm animals song",
+    "what does the cow say"
+   ],
+   "playlists": [
+    "Animal Songs",
+    "Pip's Learning Songs"
+   ],
+   "lyrics": "[Intro]\n(Let's go to the farm with Pip and Bo!)\n\n[Verse 1]\nPip and Bo went to the farm, E-I-E-I-O!\nAnd on the farm they met a cow, E-I-E-I-O!\nWith a moo moo here, and a moo moo there,\nhere a moo, there a moo, everywhere a moo moo!\nPip and Bo went to the farm, E-I-E-I-O!\n\n[Verse 2]\nPip and Bo went to the farm, E-I-E-I-O!\nAnd on the farm they met a duck, E-I-E-I-O!\nWith a quack quack here, and a quack quack there,\nhere a quack, there a quack, everywhere a quack quack!\nPip and Bo went to the farm, E-I-E-I-O!\n\n[Verse 3]\nPip and Bo went to the farm, E-I-E-I-O!\nAnd on the farm they met a sheep, E-I-E-I-O!\nWith a baa baa here, and a baa baa there,\nhere a baa, there a baa, everywhere a baa baa!\nPip and Bo went to the farm, E-I-E-I-O!\n\n[Verse 4]\nPip and Bo went to the farm, E-I-E-I-O!\nAnd on the farm they met a pig, E-I-E-I-O!\nWith an oink oink here, and an oink oink there,\nhere an oink, there an oink, everywhere an oink oink!\nPip and Bo went to the farm, E-I-E-I-O!\n\n[Break]\n(And what does Bo say? WOOF WOOF!)\n\n[Outro]\nMoo! Quack! Baa! Oink! Woof!\nPip-pip hooray!"
+  },
+  {
+   "number": 4,
+   "slug": "ep04-bubbles",
+   "name": "Bubble Counting 1 to 10",
+   "learn": "Numbers 1 to 10, then counting down",
+   "tune": "Original melody",
+   "moment": "Pip pops bubbles, Bo chases them",
+   "main_phrase": "Counting to 10 Song for Toddlers",
+   "supporting": [
+    "counting bubbles song",
+    "numbers song 1 to 10"
+   ],
+   "playlists": [
+    "Counting Songs",
+    "Pip's Learning Songs"
+   ],
+   "lyrics": "[Intro]\n(Let's count the bubbles! Ready? Go!)\n\n[Verse 1]\nOne bubble, two bubbles, float up high,\nthree bubbles, four bubbles, in the sky!\nFive bubbles, six bubbles, round and round,\nseven, eight, nine, ten, don't touch the ground!\n\n[Chorus]\nCount with Pip, count with me,\none to ten, it's easy, see!\n\n[Verse 2]\nNow let's pop them, ten to one,\npop, pop, popping, so much fun!\nTen, nine, eight, seven, six, pop!\nFive, four, three, two, one, STOP!\n\n[Chorus]\nCount with Pip, count with me,\none to ten, it's easy, see!\n\n[Outro]\nAll the bubbles popped away!\nPip-pip hooray!"
+  },
+  {
+   "number": 5,
+   "slug": "ep05-teeth",
+   "name": "Brush Your Teeth",
+   "learn": "Daily habit: brushing, top and bottom",
+   "tune": "Row Row Row Your Boat (traditional)",
+   "moment": "Bo gets a doggy toothbrush",
+   "main_phrase": "Brush Your Teeth Song for Kids",
+   "supporting": [
+    "tooth brushing song for toddlers",
+    "bedtime routine song"
+   ],
+   "playlists": [
+    "Bath and Bedtime Songs",
+    "Pip's Learning Songs"
+   ]
+  },
+  {
+   "number": 6,
+   "slug": "ep06-shapes",
+   "name": "Shapes Hunt",
+   "learn": "Circle, square, triangle, star at home",
+   "tune": "Original melody",
+   "moment": "Finding shapes in Pip's house",
+   "main_phrase": "Shapes Song for Toddlers",
+   "supporting": [
+    "circle square triangle song",
+    "shapes around the house"
+   ],
+   "playlists": [
+    "Pip's Learning Songs"
+   ]
+  },
+  {
+   "number": 7,
+   "slug": "ep07-twinkle",
+   "name": "Twinkle Twinkle Little Star",
+   "learn": "Night sky, calming down",
+   "tune": "Twinkle Twinkle (traditional, 1806 words)",
+   "moment": "Pip and Bo stargaze from the garden",
+   "main_phrase": "Twinkle Twinkle Little Star for Toddlers",
+   "supporting": [
+    "twinkle twinkle lullaby",
+    "star song for kids"
+   ],
+   "playlists": [
+    "Bath and Bedtime Songs",
+    "Classic Nursery Rhymes with Pip"
+   ],
+   "traditional": true
+  },
+  {
+   "number": 8,
+   "slug": "ep08-handwash",
+   "name": "Wash Your Hands",
+   "learn": "Hygiene: soap, scrub, rinse, dry",
+   "tune": "Original melody",
+   "moment": "Bo's muddy paws",
+   "main_phrase": "Wash Your Hands Song for Kids",
+   "supporting": [
+    "handwashing song for toddlers",
+    "hygiene song"
+   ],
+   "playlists": [
+    "Pip's Learning Songs"
+   ]
+  },
+  {
+   "number": 9,
+   "slug": "ep09-baabaa",
+   "name": "Baa Baa Black Sheep",
+   "learn": "Counting to 3, sharing",
+   "tune": "Traditional (1744 words)",
+   "moment": "Pip shares wool bags with friends",
+   "main_phrase": "Baa Baa Black Sheep with Counting",
+   "supporting": [
+    "baa baa black sheep for toddlers",
+    "sharing song"
+   ],
+   "playlists": [
+    "Classic Nursery Rhymes with Pip",
+    "Counting Songs"
+   ],
+   "traditional": true
+  },
+  {
+   "number": 10,
+   "slug": "ep10-abc",
+   "name": "ABC with Pip",
+   "learn": "The alphabet, one picture per letter",
+   "tune": "Alphabet tune (traditional)",
+   "moment": "A for apple ... Z for zebra",
+   "main_phrase": "ABC Song with Pictures",
+   "supporting": [
+    "alphabet song for toddlers",
+    "phonics song"
+   ],
+   "playlists": [
+    "Pip's Learning Songs"
+   ]
+  },
+  {
+   "number": 11,
+   "slug": "ep11-feelings",
+   "name": "Feelings Song",
+   "learn": "Happy, sad, angry, calm, and what helps",
+   "tune": "Original melody",
+   "moment": "Pip feels sad, Bo cheers him up",
+   "main_phrase": "Feelings Song for Toddlers",
+   "supporting": [
+    "emotions song for kids",
+    "happy sad song"
+   ],
+   "playlists": [
+    "Pip's Learning Songs"
+   ]
+  },
+  {
+   "number": 12,
+   "slug": "ep12-hickory",
+   "name": "Hickory Dickory Dock",
+   "learn": "Clock numbers, telling time",
+   "tune": "Traditional (1744 words)",
+   "moment": "Bo chases the mouse up the clock",
+   "main_phrase": "Hickory Dickory Dock Clock Song",
+   "supporting": [
+    "telling time song for kids",
+    "clock song"
+   ],
+   "playlists": [
+    "Classic Nursery Rhymes with Pip",
+    "Counting Songs"
+   ],
+   "traditional": true
+  },
+  {
+   "number": 13,
+   "slug": "ep13-fruits",
+   "name": "Fruit Colours",
+   "learn": "Fruits and their colours, healthy eating",
+   "tune": "Original melody",
+   "moment": "Fruit picnic with balloon friends",
+   "main_phrase": "Fruit Colors Song for Toddlers",
+   "supporting": [
+    "fruits song for kids",
+    "healthy eating song"
+   ],
+   "playlists": [
+    "Learn Colors with Pip",
+    "Pip's Learning Songs"
+   ]
+  },
+  {
+   "number": 14,
+   "slug": "ep14-humpty",
+   "name": "Humpty Dumpty (happy ending)",
+   "learn": "Helping friends",
+   "tune": "Traditional (about 1800 words)",
+   "moment": "Pip and Bo help put Humpty back together",
+   "main_phrase": "Humpty Dumpty Happy Ending",
+   "supporting": [
+    "humpty dumpty for toddlers",
+    "helping friends song"
+   ],
+   "playlists": [
+    "Classic Nursery Rhymes with Pip"
+   ],
+   "traditional": true
+  },
+  {
+   "number": 15,
+   "slug": "ep15-bigsmall",
+   "name": "Big and Small",
+   "learn": "Opposites: big/small, up/down, fast/slow",
+   "tune": "Original melody",
+   "moment": "Tiny Bo vs a giant ball",
+   "main_phrase": "Opposites Song for Toddlers",
+   "supporting": [
+    "big and small song",
+    "up and down song"
+   ],
+   "playlists": [
+    "Pip's Learning Songs"
+   ]
+  },
+  {
+   "number": 16,
+   "slug": "ep16-patacake",
+   "name": "Pat-a-Cake",
+   "learn": "Clapping game, letters",
+   "tune": "Traditional (1698 words)",
+   "moment": "Pip bakes a cake marked P for Pip",
+   "main_phrase": "Pat a Cake Clapping Song",
+   "supporting": [
+    "pat a cake for babies",
+    "clapping song for toddlers"
+   ],
+   "playlists": [
+    "Classic Nursery Rhymes with Pip"
+   ],
+   "traditional": true
+  },
+  {
+   "number": 17,
+   "slug": "ep17-rowboat",
+   "name": "Row Row Row Your Boat",
+   "learn": "Rowing actions, movement",
+   "tune": "Traditional (1852 words)",
+   "moment": "Pip and Bo row across a lake",
+   "main_phrase": "Row Row Row Your Boat Action Song",
+   "supporting": [
+    "row your boat for toddlers",
+    "action songs for kids"
+   ],
+   "playlists": [
+    "Classic Nursery Rhymes with Pip"
+   ],
+   "traditional": true
+  },
+  {
+   "number": 18,
+   "slug": "ep18-goodnight",
+   "name": "Good Night Pip",
+   "learn": "Bedtime routine, calming down",
+   "tune": "Brahms' Lullaby (traditional)",
+   "moment": "Pip and Bo fall asleep",
+   "main_phrase": "Bedtime Song for Toddlers",
+   "supporting": [
+    "good night song for kids",
+    "lullaby for babies"
+   ],
+   "playlists": [
+    "Bath and Bedtime Songs",
+    "Pip's Learning Songs"
+   ]
+  }
+ ]
+}
