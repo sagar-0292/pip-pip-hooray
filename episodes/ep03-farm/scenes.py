@@ -199,10 +199,10 @@ def animal_scene(kind):
         ax = 2400 - (2400 - 1230) * min(1.0, enter)
         # animal "talks" on the beat in the second half of the verse (moo moo here, moo moo there)
         beat = pipkit.BEAT_OVERRIDE[0] or 0
-        talking = dur * 0.4 < lt < dur * 0.8
+        talking = dur * 0.3 < lt < dur * 0.7
         talk = bounce(beat * 2) if talking else 0.0
         c.save(); cam(c, 960, 640, 1.08)
-        pip(c, 600, 985, 1.02, t, mouth=mo(f), pose="point" if lt > 1.0 and lt < dur * 0.4 else "dance",
+        pip(c, 600, 985, 1.02, t, mouth=mo(f), pose="point" if lt > 1.0 and lt < dur * 0.3 else "dance",
             expr="surprise" if 0.9 < lt < 1.6 else ("giggle" if talking else "normal"), look=(0.8, 0))
         fn(c, ax, 985, ANIMAL_SIZE[kind], t, talk=talk)
         bark = 1.0 if lt > dur * 0.82 and (lt * 4) % 2 < 1 else 0.0
@@ -211,9 +211,9 @@ def animal_scene(kind):
         # name of the animal, then its sound in bubbles on "here" and "there"
         if lt > 1.0: bouncy_word(c, name, 960, 150, 140, col, t, t - lt + 1.0)
         if talking:
-            k = int((lt - dur * 0.4) / 0.9)
+            k = int((lt - dur * 0.3) / 0.9)
             for j in range(k + 1):
-                t0 = t - lt + dur * 0.4 + j * 0.9
+                t0 = t - lt + dur * 0.3 + j * 0.9
                 side = 1 if j % 2 == 0 else -1
                 sound_bubble(c, snd + "!", 1250 + side * 260, 420 + (j % 3) * 30, t, t0, col, side)
         if lt > dur * 0.82:
@@ -267,13 +267,15 @@ SCENE_VARIANTS = {}
 def thumbnail(surf, c):
     t = 3.0
     pipkit.BEAT_OVERRIDE[0] = 0.5
-    farm(c, t); blur_surface(surf, 7); sunburst(c, t, 760, 640, (1, 1, 1), 0.22)
-    c.save(); cam(c, 760, 640, 1.25)
-    cow(c, 1080, 960, 0.9, t, talk=0.9)
-    pip(c, 560, 980, 0.95, t, mouth=0.9, pose="cheer", expr="sparkle", sway=False)
-    bo(c, 300, 990, 0.62, t, happy=True, bark=1.0)
-    c.restore()
-    sound_bubble(c, "MOO!", 1180, 250, 10.0, 9.0, hexc("#8A5A30"), 1)
-    text(c, "FARM", 1560, 560, 170, BARN, 1.0, -0.05)
-    text(c, "SOUNDS!", 1560, 760, 150, hexc("#2DCC5E"), 1.0, -0.05)
+    # background on its own layer, blurred, so the characters stay sharp
+    bg = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); bc = cairo.Context(bg)
+    farm(bc, t); bg.flush(); blur_surface(bg, 7); bg.mark_dirty()
+    c.set_source_surface(bg, 0, 0); c.paint()
+    sunburst(c, t, 640, 700, (1, 1, 1), 0.22)
+    cow(c, 1330, 1060, 0.95, t, talk=0.9)
+    pip(c, 640, 1040, 1.05, t, mouth=0.9, pose="cheer", expr="sparkle", sway=False)
+    bo(c, 260, 1050, 0.7, t, happy=True, bark=1.0)
+    sound_bubble(c, "MOO!", 1700, 560, 10.0, 9.0, hexc("#8A5A30"), -1)
+    text(c, "FARM", 1420, 150, 170, BARN, 1.0, -0.04)
+    text(c, "SOUNDS!", 1440, 330, 150, hexc("#2DCC5E"), 1.0, -0.04)
     vignette(c, 0.25)

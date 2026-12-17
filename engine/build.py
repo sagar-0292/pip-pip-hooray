@@ -192,4 +192,5 @@ if __name__ == "__main__":
     elif CMD == "render": do_render()
     elif CMD == "qa": do_qa()
     elif CMD == "preview": do_qa(fake=True)
+    elif CMD == "thumb": write_thumb()
     elif CMD == "all": do_sync(); do_render(); do_qa()
