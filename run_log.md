@@ -1,3 +1,4 @@
 # Run log
 
 - 2026-12-17 ep03-farm: built manually with Sagar (song attached by hand: Suno audio host d2lwuy8qc234o3.cloudfront.net not yet allowed). Uploaded via Windsor, scheduled 17:30 IST, thumbnail, playlist Pip's Learning Songs, AI label Yes, timed captions. Suno rejected Old MacDonald-style lyrics as copyrighted; rewrote as original.
+- 2026-12-18 ep04-bubbles: SKIPPED, nothing uploaded. (1) Claude in Chrome tools were not available in this cloud run (no tabs_context_mcp), so Suno and YouTube Studio could not be used. (2) Suno audio host d2lwuy8qc234o3.cloudfront.net is still blocked by the session network allowlist (403), so the song could not be downloaded either. Fix: turn on "Require this computer" for the scheduled task in the Claude desktop app (with Chrome + extension running), and add d2lwuy8qc234o3.cloudfront.net under Settings > Capabilities allowed domains.
