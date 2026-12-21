@@ -50,14 +50,19 @@ Create `episodes/<slug>/` with:
    (`DataTransfer` with text/plain + a `paste` ClipboardEvent on the `[contenteditable=true]` editor). Read back the `<p>` texts joined
    with newlines and compare with the lyrics; if they differ, clear and paste again. Style box (`textarea[placeholder^="heavy kicks"]`) and
    title (`input[placeholder="Song Title (Optional)"]`): set with the native value setter + `input` event. Set the title **last** (the lyrics paste can clear it).
-3. Click **Create** once (coordinates of the orange Create button; a click by element reference may not register). Uses about 10 of the
+3. **Take a screenshot and read the lyrics box back immediately before clicking**: an empty box gives an instrumental and wastes the credits.
+   The first paste can be ignored if the editor isn't focused, so click into the box first. The window can also change size, which moves the buttons.
+   Click **Create** once (coordinates of the orange Create button; a click by element reference may not register). Uses about 10 of the
    owner's Suno credits; he approved this for scheduled runs. Each Create gives two full v6-mini versions plus two 1-minute previews.
    If an error toast says the lyrics contain **copyrighted material**, rewrite the lyrics as original words (no famous rhyme patterns like
    "E-I-E-I-O" or "here a ..., there a ..."), update episode.json and the scenes to match, and try once more.
-4. Wait about 90 s, until both v6-mini versions show a duration. Get their song ids from the `/song/<id>` links (ignore V6.1 PREVIEW ones).
-   Download in the workspace: `curl -sSL -o work/song.m4a https://d2lwuy8qc234o3.cloudfront.net/1/clip/<id>.m4a`
-   then `ffmpeg -y -i work/song.m4a -b:a 192k work/song.mp3`. Check it is 60 to 180 s long (`ffprobe`).
-   Use the first version; if the analysis below matches fewer than 60% of lines, try the second.
+4. Wait about 90 s, until both v6-mini versions show a duration (ignore V6.1 PREVIEW ones). Pick the first; it must be 60 to 180 s long.
+   Open its page and check the Lyrics section shows the real lyrics, not `[Instrumental]`.
+5. Download it **only with Suno's own Download option** (three-dot menu > Download > MP3). Suno limits downloads per plan, and each new song uses one.
+   First check "Downloads remaining" on `https://suno.com/account`. If it is 0, stop (hard rules) and tell the owner. Never buy more.
+   **Never fetch the audio from Suno's file servers (cloudfront links) or any other way round that limit.**
+   The MP3 lands in the Downloads folder of the owner's computer. Bring it into the session with the computer's file tools and save it as `work/song.mp3`.
+   If that folder can't be reached, stop (hard rules) and ask the owner to attach the MP3 in the chat; when he does, carry on from section 4.
 
 ## 4. Build and check the video
 ```bash
@@ -89,7 +94,8 @@ Links: `https://raw.githubusercontent.com/sagar-0292/pip-pip-hooray/media/<slug>
 ## 7. Finish in YouTube Studio (Chrome, best effort)
 Open `https://studio.youtube.com/video/<video_id>/edit` in a tab and keep it the active tab (Studio stays blank in a background tab).
 - "Altered or synthetic content" question: choose **Yes** (the music is AI-generated and is the main focus). Save.
-- Subtitles: English, three-dot menu, Upload file, **With timing**, `out/captions.srt` (use the `file_upload` tool on the hidden file input; never click it). Done.
+- Subtitles (`/video/<video_id>/translations`): set the language to English (untick "default for my channel"). If automatic captions already exist: pencil icon, Continue,
+  then three-dot menu, Upload file, **With timing**; don't click Continue there. Upload `out/captions.srt` (with the `file_upload` tool on the hidden file input; never click it), then Publish.
 If Studio won't load after two tries, leave these for the owner and say so in the message.
 
 ## 8. Record and report

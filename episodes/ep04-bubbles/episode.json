@@ -1,0 +1,82 @@
+{
+ "number": 4,
+ "slug": "ep04-bubbles",
+ "title": "Counting to 10 Song for Toddlers | Pip and Bo | Kids Songs and Nursery Rhymes",
+ "short_name": "Bubble Counting 1 to 10",
+ "topic": "Numbers 1 to 10, then counting down",
+ "suno_style": "upbeat kids pop sing-along, 115 bpm, bright major key, piano, xylophone, bouncy bass, light drums, hand claps, energetic cute young child lead vocal with very clear pronunciation, kids choir on the hooks, short intro",
+ "verses": [
+  {
+   "scene": "intro",
+   "lines": [
+    "Let's count the bubbles! Ready? Go!"
+   ]
+  },
+  {
+   "scene": "count",
+   "lines": [
+    "One bubble, two bubbles, float up high,",
+    "three bubbles, four bubbles, in the sky!",
+    "Five bubbles, six bubbles, round and round,",
+    "seven, eight, nine, ten, don't touch the ground!"
+   ]
+  },
+  {
+   "scene": "chorus1",
+   "lines": [
+    "Count with Pip, count with me,",
+    "one to ten, it's easy, see!"
+   ]
+  },
+  {
+   "scene": "pop",
+   "lines": [
+    "Now let's pop them, ten to one,",
+    "pop, pop, popping, so much fun!",
+    "Ten, nine, eight, seven, six, pop!",
+    "Five, four, three, two, one, STOP!"
+   ]
+  },
+  {
+   "scene": "chorus2",
+   "lines": [
+    "Count with Pip, count with me,",
+    "one to ten, it's easy, see!"
+   ]
+  },
+  {
+   "scene": "outro",
+   "lines": [
+    "All the bubbles popped away!",
+    "Pip-pip hooray!"
+   ]
+  }
+ ],
+ "description_intro": "A counting to 10 song for toddlers! Count bubbles from 1 to 10 with Pip and his puppy Bo, then pop them one by one and count all the way back down. A fun sing-along for toddlers and preschoolers (ages 1 to 5).",
+ "learning_points": [
+  "Counting up from 1 to 10",
+  "Counting down from 10 to 1",
+  "Recognising the numbers 1 to 10"
+ ],
+ "tags": [
+  "counting to 10 song for toddlers",
+  "counting bubbles song",
+  "numbers song 1 to 10",
+  "pip and bo",
+  "pip pip hooray",
+  "kids songs",
+  "nursery rhymes",
+  "toddler songs"
+ ],
+ "hashtags": [
+  "#CountingSong",
+  "#Numbers1to10",
+  "#KidsSongs",
+  "#NurseryRhymes",
+  "#PipAndBo"
+ ],
+ "playlists": [
+  "Counting Songs",
+  "Pip's Learning Songs"
+ ]
+}
