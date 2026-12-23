@@ -373,6 +373,8 @@ def pip(c, x, y, s, t, mouth=0.0, pose="rest", beat=0.0, look=(0, 0), jump=0.0, 
             return side * (120 + 10 * math.sin(t * 10)), -355 + 25 * math.sin(t * 10 + side)
         if pose == "rub_tummy":
             return side * 58 + 26 * math.cos(t * 9 + (0 if side < 0 else math.pi)), -185 + 24 * math.sin(t * 9 + (0 if side < 0 else math.pi))
+        if pose in ("brush", "brush_low") and side == 1:   # toothbrush at the mouth, scrubbing
+            return 150 + 14 * math.sin(t * 15), (-300 if pose == "brush" else -268) + 10 * math.cos(t * 15)
         if pose == "shrug":
             return side * 215, -215
         if pose == "point" and side == 1:

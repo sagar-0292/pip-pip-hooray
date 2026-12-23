@@ -1,0 +1,102 @@
+{
+ "number": 5,
+ "slug": "ep05-teeth",
+ "title": "Brush Your Teeth Song for Kids | Pip and Bo | Kids Songs and Nursery Rhymes",
+ "short_name": "Brush Your Teeth",
+ "topic": "Daily habit: brushing, top and bottom",
+ "suno_style": "upbeat kids pop sing-along, 115 bpm, bright major key, piano, xylophone, bouncy bass, light drums, hand claps, energetic cute young child lead vocal with very clear pronunciation, kids choir on the hooks, short intro",
+ "verses": [
+  {
+   "scene": "intro",
+   "lines": [
+    "Brush, brush, brush! Let's brush with Pip!"
+   ]
+  },
+  {
+   "scene": "top",
+   "lines": [
+    "Brush the top teeth, brush brush brush,",
+    "little circles, not a rush!",
+    "Up and down and round we go,",
+    "shiny teeth, a happy glow!"
+   ]
+  },
+  {
+   "scene": "chorus1",
+   "lines": [
+    "Brush your teeth, brush your teeth,",
+    "on the top and underneath!",
+    "Morning time and night time too,",
+    "sparkly smiles for me and you!"
+   ]
+  },
+  {
+   "scene": "bottom",
+   "lines": [
+    "Now the bottom, brush brush brush,",
+    "front and back, a foamy swoosh!",
+    "Wiggle, wiggle, side to side,",
+    "open up and smile wide!"
+   ]
+  },
+  {
+   "scene": "bo",
+   "lines": [
+    "Bo wants a turn! Here's your doggy brush! Woof!"
+   ]
+  },
+  {
+   "scene": "rinse",
+   "lines": [
+    "Spit the foam out, splish splash splash,",
+    "rinse your mouth out, quick as a flash!",
+    "Swish the water, swish swish swish,",
+    "clean as a whistle, that's my wish!"
+   ]
+  },
+  {
+   "scene": "chorus2",
+   "lines": [
+    "Brush your teeth, brush your teeth,",
+    "on the top and underneath!",
+    "Morning time and night time too,",
+    "sparkly smiles for me and you!"
+   ]
+  },
+  {
+   "scene": "outro",
+   "lines": [
+    "Shiny smiles, all clean today!",
+    "Pip-pip hooray!"
+   ]
+  }
+ ],
+ "description_intro": "A brush your teeth song for kids! Brush the top teeth and the bottom teeth with Pip and his puppy Bo, using little circles, then spit, rinse and swish for a sparkly smile. A fun morning and bedtime routine sing-along for toddlers and preschoolers (ages 1 to 5).",
+ "learning_points": [
+  "Brushing the top teeth and the bottom teeth",
+  "Little circles, front and back, side to side",
+  "Spit and rinse when you are done",
+  "Brush in the morning and at night time"
+ ],
+ "tags": [
+  "brush your teeth song for kids",
+  "tooth brushing song for toddlers",
+  "bedtime routine song",
+  "pip and bo",
+  "pip pip hooray",
+  "kids songs",
+  "nursery rhymes",
+  "toddler songs"
+ ],
+ "hashtags": [
+  "#BrushYourTeeth",
+  "#ToothBrushingSong",
+  "#KidsSongs",
+  "#NurseryRhymes",
+  "#PipAndBo"
+ ],
+ "playlists": [
+  "Bath and Bedtime Songs",
+  "Pip's Learning Songs"
+ ]
+}
