@@ -1,0 +1,108 @@
+{
+ "number": 6,
+ "slug": "ep06-shapes",
+ "title": "Shapes Song for Toddlers | Pip and Bo | Kids Songs and Nursery Rhymes",
+ "short_name": "Shapes Hunt",
+ "topic": "Circle, square, triangle, star at home",
+ "suno_style": "upbeat kids pop sing-along, 115 bpm, bright major key, piano, xylophone, bouncy bass, light drums, hand claps, energetic cute young child lead vocal with very clear pronunciation, kids choir on the hooks, short intro",
+ "verses": [
+  {
+   "scene": "intro",
+   "lines": [
+    "Shapes, shapes, where are the shapes?",
+    "Let's go hunting with Pip!"
+   ]
+  },
+  {
+   "scene": "circle",
+   "lines": [
+    "Round and round with no corners at all,",
+    "a circle, a circle, like my ball!",
+    "The clock on the wall goes tick, tick, tock,",
+    "a circle, a circle, round like the clock!"
+   ]
+  },
+  {
+   "scene": "square",
+   "lines": [
+    "One, two, three, four, four sides the same,",
+    "a square, a square, my picture frame!",
+    "Look out the window, what do I see?",
+    "A square, a square, looking at me!"
+   ]
+  },
+  {
+   "scene": "chorus1",
+   "lines": [
+    "Look around, look around, shapes are everywhere!",
+    "On the table, on the chair, shapes are everywhere!"
+   ]
+  },
+  {
+   "scene": "triangle",
+   "lines": [
+    "One, two, three, three sides so high,",
+    "a triangle, a triangle, pointing to the sky!",
+    "A slice of toast, a party hat,",
+    "a triangle, a triangle, look at that!"
+   ]
+  },
+  {
+   "scene": "bo",
+   "lines": [
+    "Bo found a circle! It's his doggy bowl! Woof woof!"
+   ]
+  },
+  {
+   "scene": "star",
+   "lines": [
+    "Five little points, shining bright,",
+    "a star, a star, my bedtime light!",
+    "On my blanket, on my wall,",
+    "a star, a star, the best of all!"
+   ]
+  },
+  {
+   "scene": "chorus2",
+   "lines": [
+    "Look around, look around, shapes are everywhere!",
+    "On the table, on the chair, shapes are everywhere!"
+   ]
+  },
+  {
+   "scene": "outro",
+   "lines": [
+    "Circle, square, triangle, star!",
+    "Pip-pip hooray!"
+   ]
+  }
+ ],
+ "description_intro": "A shapes song for toddlers! Go on a shapes hunt around the house with Pip and his puppy Bo and find a circle, a square, a triangle and a star: the clock, the window, a slice of toast and Pip's bedtime star. A fun sing-along for toddlers and preschoolers (ages 1 to 5).",
+ "learning_points": [
+  "A circle is round with no corners",
+  "A square has four sides that are all the same",
+  "A triangle has three sides and three points",
+  "A star has five points",
+  "Shapes are everywhere around the house"
+ ],
+ "tags": [
+  "shapes song for toddlers",
+  "circle square triangle song",
+  "shapes around the house",
+  "pip and bo",
+  "pip pip hooray",
+  "kids songs",
+  "nursery rhymes",
+  "toddler songs"
+ ],
+ "hashtags": [
+  "#ShapesSong",
+  "#LearnShapes",
+  "#KidsSongs",
+  "#NurseryRhymes",
+  "#PipAndBo"
+ ],
+ "playlists": [
+  "Pip's Learning Songs"
+ ]
+}
